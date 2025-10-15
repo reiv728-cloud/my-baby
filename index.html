@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For My Baby Aicelle 💕</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Poppins:wght@300;400;600&family=Great+Vibes&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Floating Hearts Background -->
+    <div class="floating-hearts" id="floatingHearts"></div>
+    
+    <!-- Sparkle Effects -->
+    <div class="sparkles" id="sparkles"></div>
+
+    <!-- Background Music -->
+    <audio id="bgMusic" loop autoplay>
+        <source src="Daniel_Caesar_-_Always_CeeNaija.com_.mp3" type="audio/mpeg">
+    </audio>
+    
+    <!-- Music Control Button -->
+    <button class="music-toggle playing" id="musicToggle">
+        <span class="music-icon">🎵</span>
+        <span class="music-text">Pause Music</span>
+    </button>
+
+    <!-- Send Love Button -->
+    <button class="send-love-btn" id="sendLoveBtn" title="Send her love ❤️">
+        <span class="love-pulse">💖</span>
+    </button>
+
+    <!-- Opening Scene -->
+    <section class="opening-scene active" id="openingScene">
+        <div class="opening-content">
+            <h1 class="opening-title fade-in">Hi Baby 🌸</h1>
+            <p class="opening-text fade-in-delay">This place is made just for you...</p>
+            <p class="opening-subtext fade-in-delay-2">A reminder of how much I love you every day 💕</p>
+            <button class="enter-btn" id="enterBtn">Enter Our World ✨</button>
+        </div>
+        <div class="floating-stickers">
+            <span class="sticker">💖</span>
+            <span class="sticker">✨</span>
+            <span class="sticker">🌸</span>
+            <span class="sticker">💕</span>
+            <span class="sticker">🌟</span>
+            <span class="sticker">💝</span>
+            <span class="sticker">🦋</span>
+            <span class="sticker">🌺</span>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <div class="main-content" id="mainContent">
+        
+        <!-- Love Letter Section -->
+        <section class="love-letter" id="loveLetter">
+            <div class="container">
+                <div class="letter-envelope">
+                    <div class="letter-header">
+                    <h2 class="section-title">💌 My Love Letter to You</h2>
+                    </div>
+                    <div class="letter-body">
+                        <p class="letter-text typewriter" id="letterText"></p>
+                        <div class="letter-stickers">
+                            <span class="letter-sticker">❤️</span>
+                            <span class="letter-sticker">💕</span>
+                            <span class="letter-sticker">👫</span>
+                            <span class="letter-sticker">💑</span>
+                        </div>
+                    </div>
+                    <div class="letter-signature">
+                        <p>With all my love,</p>
+                        <p class="signature">Genrei 💕</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Reasons Why Section -->
+        <section class="reasons-section" id="reasonsSection">
+            <div class="container">
+                <h2 class="section-title glow-text">🌼 Reasons Why You're Special</h2>
+                <div class="reasons-grid" id="reasonsGrid">
+                    <div class="reason-card" data-reason="1">
+                        <div class="reason-icon">💖</div>
+                        <h3>Your Smile</h3>
+                        <p>The way you smile absolutely wrecks me. It's like watching the sun break through clouds — radiant, warm, and impossible to look away from.</p>
+                    </div>
+                    <div class="reason-card" data-reason="2">
+                        <div class="reason-icon">✨</div>
+                        <h3>Your Heart</h3>
+                        <p>Your heart is pure magic. The way you love, the way you care — you make me believe in the kind of goodness I thought only existed in dreams.</p>
+                    </div>
+                    <div class="reason-card" data-reason="3">
+                        <div class="reason-icon">🩷</div>
+                        <h3>Your Presence</h3>
+                        <p>When you're near, everything just makes sense. You calm every storm in my mind and fill every empty space in my soul. You are my sanctuary.</p>
+                    </div>
+                    <div class="reason-card" data-reason="4">
+                        <div class="reason-icon">💫</div>
+                        <h3>The Way You Love Me</h3>
+                        <p>You love me in a way that makes me feel seen, wanted, and completely cherished. I'll spend forever trying to make you feel even half as special as you make me feel.</p>
+                    </div>
+                    <div class="reason-card" data-reason="5">
+                        <div class="reason-icon">🌸</div>
+                        <h3>Your Laugh</h3>
+                        <p>That sound when you really laugh? It's my favorite melody. I'd do anything to hear it, to be the reason behind it, to make you smile like that every single day.</p>
+                    </div>
+                    <div class="reason-card" data-reason="6">
+                        <div class="reason-icon">💝</div>
+                        <h3>Everything About You</h3>
+                        <p>Your strength, your vulnerability, your quirks, your fire — I'm completely captivated by every layer of you. You're breathtaking in ways you don't even realize.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Love Meter Section -->
+        <section class="love-meter-section" id="loveMeterSection">
+            <div class="container">
+                <h2 class="section-title glow-text">💗 My Love for You</h2>
+                <div class="love-meter-container">
+                    <div class="meter-display">
+                        <div class="meter-bar">
+                            <div class="meter-fill" id="meterFill">
+                                <span class="meter-sparkle">✨</span>
+                            </div>
+                        </div>
+                        <div class="meter-labels">
+                            <span>0%</span>
+                            <span class="meter-value" id="meterValue">∞%</span>
+                            <span>100%</span>
+                        </div>
+                    </div>
+                    <p class="meter-message">My love for you is infinite, unconditional, and completely unstoppable 💕</p>
+                    <button class="increase-love-btn" id="increaseLoveBtn">
+                        <span>Show Me More Love 💖</span>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Final Scene -->
+        <section class="final-scene" id="finalScene">
+            <div class="final-content">
+                <div class="rose-petals" id="rosePetals"></div>
+                <h2 class="final-title glow-text">You are my always 💕</h2>
+                <p class="final-message">In every lifetime, every universe, every possible reality...</p>
+                <p class="final-message">I would choose you. Over and over again, without hesitation.</p>
+                <p class="final-message">You are my peace, my passion, my forever home.</p>
+                <p class="final-message">Thank you for being beautifully, perfectly, unapologetically you.</p>
+                <div class="final-signature">
+                    <p>Always yours,</p>
+                    <p class="signature-name">— Genrei 💕</p>
+                </div>
+                <div class="floating-hearts-final">
+                    <span class="heart-final">💖</span>
+                    <span class="heart-final">💕</span>
+                    <span class="heart-final">💗</span>
+                    <span class="heart-final">💓</span>
+                    <span class="heart-final">💝</span>
+                </div>
+            </div>
+        </section>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
